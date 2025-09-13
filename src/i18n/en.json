@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "lobby": "Lobby",
+    "consult": "Consultation",
+    "summary": "Summary"
+  },
+  "sessionLobby": {
+    "title": "Session Lobby",
+    "subtitle": "Check your mic and choose a language to begin.",
+    "micOk": "Mic OK",
+    "micBlocked": "Mic blocked",
+    "micError": "Mic error",
+    "start": "Start Consultation"
+  },
+  "buttons": {
+    "micTest": "Mic Test",
+    "endSession": "End Session",
+    "backToLobby": "Back to Lobby"
+  },
+  "lang": {
+    "auto": "Auto",
+    "enIN": "English (India)",
+    "hiIN": "Hindi (India)"
+  },
+  "patient": {
+    "title": "Patient",
+    "memberSelf": "Member: Self",
+    "memberSpouse": "Member: Spouse"
+  },
+  "checklist": {
+    "title": "Checklist",
+    "modules": {
+      "intro": "Introduction",
+      "basic": "Basic Info",
+      "lifestyle": "Lifestyle",
+      "history": "Medical History",
+      "recent": "Recent Status",
+      "hosp": "Hospitalization",
+      "vision": "Vision",
+      "additional": "Additional",
+      "insurance": "Insurance",
+      "female": "Female Health",
+      "final": "Final",
+      "closing": "Closing"
+    }
+  },
+  "suggestions": {
+    "title": "Reflexive Questions"
+  },
+  "summary": {
+    "title": "Consultation Summary",
+    "subtitle": "Generate and view the session summary.",
+    "generate": "Generate Summary",
+    "generating": "Generating…"
+  }
+}
+

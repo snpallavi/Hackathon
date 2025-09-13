@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "lobby": "लॉबी",
+    "consult": "परामर्श",
+    "summary": "सारांश"
+  },
+  "sessionLobby": {
+    "title": "सेशन लॉबी",
+    "subtitle": "कृपया माइक्रोफोन जाँचें और भाषा चुनें।",
+    "micOk": "माइक ठीक",
+    "micBlocked": "माइक ब्लॉक",
+    "micError": "माइक त्रुटि",
+    "start": "परामर्श शुरू करें"
+  },
+  "buttons": {
+    "micTest": "माइक टेस्ट",
+    "endSession": "सेशन समाप्त",
+    "backToLobby": "लॉबी पर वापस"
+  },
+  "lang": {
+    "auto": "स्वतः",
+    "enIN": "अंग्रेज़ी (भारत)",
+    "hiIN": "हिंदी (भारत)"
+  },
+  "patient": {
+    "title": "रोगी",
+    "memberSelf": "सदस्य: स्वयं",
+    "memberSpouse": "सदस्य: जीवनसाथी"
+  },
+  "checklist": {
+    "title": "चेकलिस्ट",
+    "modules": {
+      "intro": "परिचय",
+      "basic": "मूल जानकारी",
+      "lifestyle": "जीवनशैली",
+      "history": "चिकित्सा इतिहास",
+      "recent": "हाल की स्थिति",
+      "hosp": "अस्पताल में भर्ती",
+      "vision": "दृष्टि",
+      "additional": "अतिरिक्त",
+      "insurance": "बीमा",
+      "female": "महिला स्वास्थ्य",
+      "final": "अंतिम",
+      "closing": "समापन"
+    }
+  },
+  "suggestions": {
+    "title": "रिफ्लेक्सिव प्रश्न"
+  },
+  "summary": {
+    "title": "परामर्श सारांश",
+    "subtitle": "सेशन का सारांश बनाएँ और देखें।",
+    "generate": "सारांश बनाएँ",
+    "generating": "बना रहा है…"
+  }
+}
+
